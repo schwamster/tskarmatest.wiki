@@ -50,7 +50,8 @@ Open tsconfig.json and set sourceMap to true
 set programm to "${workspaceRoot}/src/app.js" and sourceMap to true (debug support for ts)
 
 ## bonus show jsdoc
-decorate the subtract function like this:
+### decorate the subtract function like this:
+
     [lang=js]
     /**this function will subtract b from a */
     export function subtract(a: number, b: number) : number {
@@ -76,7 +77,7 @@ The following will take care of installing and configuring karma/jasmin to work 
 
 ### configure karma 
 
-- karma init
+####karma init
 
     [lang=js]
     defaults plus: frameworks: browserify; files: ./test/*.ts; preprocessors on ts -> browserify ->     browserify: {
@@ -89,6 +90,7 @@ The following will take care of installing and configuring karma/jasmin to work 
 - typings install dt~jasmine --save --global
 
 ### Add test file test/simple.spec.ts
+
     [lang=js]
     ///<reference path="../typings/index.d.ts"/>
     ///<reference path="../src/simple.ts"/>
